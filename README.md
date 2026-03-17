@@ -1,4 +1,4 @@
-# 📂 Structuri de Date și Algoritmi (SDA)
+# Structuri de Date și Algoritmi (SDA)
 
 Acest repository conține implementările realizate în cadrul laboratoarelor de **SDA**.
 
