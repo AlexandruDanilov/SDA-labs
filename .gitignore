@@ -1,0 +1,17 @@
+# C build artifacts
+lab-01/linked_lists
+lab-02/doubly_linked_lists
+lab-02/doubly_linked_lists_prime
+lab-03/stack
+lab-03/queue
+lab-04/hashtable
+lab-05/binary_tree
+lab-05/height
+lab-06/heap
+lab-06/best_k
+lab-06/bst
+lab-07/treap
+lab-08/trie
+
+# macOS debug-symbol bundles
+*.dSYM/
